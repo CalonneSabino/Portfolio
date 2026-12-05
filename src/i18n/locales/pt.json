@@ -1,0 +1,143 @@
+{
+  "nav": {
+    "home": "Início",
+    "about": "Sobre",
+    "experience": "Experiência",
+    "skills": "Tecnologias",
+    "certificates": "Formação",
+    "devops": "DevOps",
+    "contact": "Contato"
+  },
+
+  "home": {
+    "greeting": "Olá, me chamo",
+    "name": "Calonne Sabino",
+    "role": "E eu sou",
+    "roleSpan": "DevOps Engineer"
+  },
+
+  "about": {
+    "title": "Sobre mim",
+    "subtitle": "Quem sou",
+
+    "intro": "Me chamo Calonne e sou",
+    "introSpan": "DevOps Engineer & Dev Frontend",
+
+    "p1": "Sou Desenvolvedora Full Stack com experiência profissional em React e TypeScript. Atualmente atuo como DevOps Assistant, trabalhando com infraestrutura em nuvem, automação de deploys e provisionamento de infraestrutura utilizando AWS e Terraform.",
+
+    "p2": "Minha experiência em desenvolvimento e DevOps me permite compreender todo o ciclo de vida de uma aplicação, desde o desenvolvimento de novas funcionalidades até o provisionamento de infraestrutura, deploy, monitoramento e manutenção de ambientes em produção.",
+
+    "p3": "No dia a dia trabalho com GitLab CI/CD, Terraform, Docker, Argo CD, AWS, Cloudflare, Linux, Grafana e Zabbix. Também participo da implementação de projetos de infraestrutura e automação, sempre buscando soluções escaláveis, confiáveis e de fácil manutenção.",
+
+    "p4": "Atualmente curso Análise e Desenvolvimento de Sistemas (ADS) e continuo aprofundando meus conhecimentos em Cloud, DevOps e Engenharia de Software. Também estudo inglês e alemão com o objetivo de atuar em equipes e projetos internacionais.",
+
+    "cv": "Download CV"
+  },
+
+  "services": {
+    "title": "Experiência",
+    "subtitle": "Áreas de atuação",
+
+    "frontend": {
+      "title": "Full Stack Development",
+      "desc": "Desenvolvimento de aplicações web utilizando React, TypeScript, JavaScript e tecnologias modernas, sempre buscando código limpo, componentes reutilizáveis e boa experiência para o usuário."
+    },
+
+    "responsive": {
+      "title": "Cloud & DevOps",
+      "desc": "Provisionamento de infraestrutura, automação de deploys, gerenciamento de ambientes em nuvem e implementação de pipelines CI/CD utilizando ferramentas modernas do ecossistema DevOps."
+    },
+
+    "web": {
+      "title": "Automation & Infrastructure",
+      "desc": "Automação de processos, gerenciamento de containers, observabilidade e melhoria contínua de ambientes de produção utilizando práticas de Infrastructure as Code e GitOps."
+    }
+  },
+
+  "skills": {
+    "title": "Tecnologias",
+    "subtitle": "Stack",
+
+    "heading": "Tecnologias que utilizo no dia a dia",
+
+    "p1": "Trabalho com infraestrutura em nuvem, automação de pipelines e containerização de aplicações em ambientes de produção.",
+
+    "p2": "Também tenho experiência profissional em desenvolvimento com React e TypeScript, o que me permite entender todo o ciclo de vida de uma aplicação.",
+
+    "p3": "Acredito em aprendizado contínuo — estou sempre aprofundando meus conhecimentos em Cloud, Kubernetes e Engenharia de Software.",
+
+    "more": "Ver currículo",
+    "labelDevOps": "DevOps & Cloud",
+    "labelDev": "Desenvolvimento"
+  },
+
+  "certificates": {
+    "title": "Formação",
+    "subtitle": "Educação & Cursos"
+  },
+
+  "devops": {
+    "title": "DevOps",
+    "subtitle": "Infraestrutura, Cloud & Automação",
+
+    "description": "Atualmente atuo com automação de pipelines CI/CD, provisionamento de infraestrutura, deploy de aplicações e gerenciamento de ambientes em nuvem utilizando AWS, Terraform, Docker, GitLab CI/CD e Argo CD. Também trabalho com observabilidade utilizando Grafana e Zabbix.",
+
+    "workflow": {
+      "title": "Fluxo de Deploy",
+
+      "steps": {
+        "gitlab": {
+          "name": "GitLab",
+          "desc": "Controle de versão e colaboração"
+        },
+        "cicd": {
+          "name": "GitLab CI/CD",
+          "desc": "Builds e pipelines automatizados"
+        },
+        "docker": {
+          "name": "Docker",
+          "desc": "Criação de imagens e containers"
+        },
+        "argocd": {
+          "name": "Argo CD",
+          "desc": "Deploy contínuo utilizando GitOps"
+        },
+
+        "aws": {
+          "name": "AWS ECS / EC2",
+          "desc": "Execução das aplicações em nuvem"
+        },
+
+        "cloudflare": {
+          "name": "Cloudflare",
+          "desc": "DNS, SSL, CDN e proteção"
+        },
+
+        "production": {
+          "name": "Produção",
+          "desc": "Ambiente entregue aos usuários"
+        },
+
+        "monitoring": {
+          "name": "Grafana & Zabbix",
+          "desc": "Observabilidade e monitoramento"
+        }
+      }
+    },
+
+    "tools": "Tecnologias utilizadas"
+  },
+
+  "contact": {
+    "title": "Contato",
+    "subtitle": "Vamos conversar",
+    "heading": "Entre em contato",
+    "description": "Estou sempre aberta a conversar sobre tecnologia, oportunidades profissionais, colaboração em projetos ou apenas trocar experiências. Será um prazer falar com você.",
+    "namePlaceholder": "Seu nome",
+    "emailPlaceholder": "Seu e-mail",
+    "messagePlaceholder": "Sua mensagem",
+    "send": "Enviar mensagem",
+    "successMsg": "Mensagem enviada! Obrigada pelo contato.",
+    "sendAnother": "Enviar outra"
+  }
+}

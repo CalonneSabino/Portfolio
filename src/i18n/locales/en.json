@@ -1,0 +1,90 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About me",
+    "services": "Services",
+    "skills": "Skills",
+    "certificates": "Certificates",
+    "devops": "DevOps",
+    "contact": "Contact"
+  },
+  "home": {
+    "greeting": "Hi, my name is",
+    "name": "Calonne Sabino",
+    "role": "And I am a",
+    "roleSpan": "DevOps Engineer"
+  },
+  "about": {
+    "title": "About me",
+    "subtitle": "Who I am",
+    "intro": "My name is Calonne and I am a",
+    "introSpan": "DevOps Engineer & Frontend Developer",
+    "p1": "I am a Frontend Developer with professional experience in React and TypeScript. Currently I work as a DevOps Engineer, designing and building cloud infrastructure from scratch as well as maintaining and evolving existing environments using AWS and Terraform.",
+    "p2": "My background in both frontend development and DevOps allows me to understand the full application lifecycle — from building interfaces to provisioning infrastructure, deploying, monitoring and maintaining production environments.",
+    "p3": "Day-to-day I work with GitLab CI/CD, Terraform, Docker, Argo CD, AWS, Cloudflare, Linux, Grafana and Zabbix. I take part in infrastructure and automation projects, always aiming for scalable, reliable and easy-to-maintain solutions.",
+    "p4": "I am currently studying Systems Analysis and Development (ADS) and continuously expanding my knowledge in Cloud, DevOps and Software Engineering. I also study English and German with the goal of working on international teams and projects.",
+    "cv": "Download CV"
+  },
+  "services": {
+    "title": "Experience",
+    "subtitle": "Areas of expertise",
+    "frontend": {
+      "title": "Frontend Development",
+      "desc": "Building web applications with React, TypeScript, JavaScript and modern technologies — always aiming for clean code, reusable components and a great user experience."
+    },
+    "responsive": {
+      "title": "Cloud & DevOps",
+      "desc": "Infrastructure provisioning, deploy automation, cloud environment management and CI/CD pipeline implementation using modern DevOps tooling."
+    },
+    "web": {
+      "title": "Automation & Infrastructure",
+      "desc": "Process automation, container management, observability and continuous improvement of production environments using Infrastructure as Code and GitOps practices."
+    }
+  },
+  "skills": {
+    "title": "Skills",
+    "subtitle": "Stack",
+    "heading": "Technologies I use every day",
+    "p1": "I work with cloud infrastructure, pipeline automation and application containerization in production environments.",
+    "p2": "I also have professional frontend experience with React and TypeScript, giving me a full picture of the application lifecycle.",
+    "p3": "I believe in continuous learning — constantly deepening my knowledge in Cloud, Kubernetes and Software Engineering.",
+    "more": "View résumé",
+    "labelDevOps": "DevOps & Cloud",
+    "labelDev": "Development"
+  },
+  "certificates": {
+    "title": "My Certificates",
+    "subtitle": "Achievements"
+  },
+  "devops": {
+    "title": "DevOps",
+    "subtitle": "Infrastructure & Automation",
+    "description": "I work in DevOps with a focus on CI/CD pipeline automation, container orchestration, and cloud infrastructure. I have hands-on experience with AWS (ECS, EC2, Route 53), Cloudflare, Docker, Argo CD, and observability tools such as Grafana and Zabbix.",
+    "workflow": {
+      "title": "Deployment Pipeline",
+      "steps": {
+        "gitlab": { "name": "GitLab", "desc": "Version control & collaboration" },
+        "cicd": { "name": "GitLab CI/CD", "desc": "Automated build & test pipelines" },
+        "docker": { "name": "Docker", "desc": "Containerization & image building" },
+        "argocd": { "name": "Argo CD", "desc": "GitOps continuous delivery" },
+        "aws": { "name": "AWS ECS / EC2", "desc": "Scalable cloud compute" },
+        "cloudflare": { "name": "Cloudflare", "desc": "CDN, DNS & security layer" },
+        "production": { "name": "Production", "desc": "Live environment delivered to users" },
+        "monitoring": { "name": "Grafana / Zabbix", "desc": "Metrics, alerts & observability" }
+      }
+    },
+    "tools": "Tools & Technologies"
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Get in touch",
+    "heading": "Get in touch",
+    "description": "Want to exchange ideas, propose a project, or just say hi? Fill out the form and I will get back to you as soon as possible.",
+    "namePlaceholder": "Your name",
+    "emailPlaceholder": "Your e-mail",
+    "messagePlaceholder": "Your message",
+    "send": "Send message",
+    "successMsg": "Message sent! Thank you for reaching out.",
+    "sendAnother": "Send another"
+  }
+}
