@@ -12,17 +12,17 @@
     "greeting": "Hi, my name is",
     "name": "Calonne Sabino",
     "role": "And I am a",
-    "roleSpan": "DevOps Engineer"
+    "typedStrings": ["DevOps Engineer", "Frontend Developer", "Gamer 🎮", "Pet mom 🐁🐈"]
   },
   "about": {
     "title": "About me",
     "subtitle": "Who I am",
     "intro": "My name is Calonne and I am a",
-    "introSpan": "DevOps Engineer & Frontend Developer",
-    "p1": "I am a Frontend Developer with professional experience in React and TypeScript. Currently I work as a DevOps Engineer, designing and building cloud infrastructure from scratch as well as maintaining and evolving existing environments using AWS and Terraform.",
-    "p2": "My background in both frontend development and DevOps allows me to understand the full application lifecycle — from building interfaces to provisioning infrastructure, deploying, monitoring and maintaining production environments.",
-    "p3": "Day-to-day I work with GitLab CI/CD, Terraform, Docker, Argo CD, AWS, Cloudflare, Linux, Grafana and Zabbix. I take part in infrastructure and automation projects, always aiming for scalable, reliable and easy-to-maintain solutions.",
-    "p4": "I am currently studying Systems Analysis and Development (ADS) and continuously expanding my knowledge in Cloud, DevOps and Software Engineering. I also study English and German with the goal of working on international teams and projects.",
+    "introSpan": "DevOps Engineer",
+    "p1": "I work as a DevOps Engineer, designing and building cloud infrastructure from scratch based on each project's architecture, as well as maintaining and evolving existing environments using AWS and Terraform.",
+    "p2": "I also have professional experience in frontend development with React and TypeScript, which gives me a full picture of the application lifecycle — from the interface all the way to infrastructure, deployment and production monitoring.",
+    "p3": "Day-to-day I work with GitLab CI/CD, Terraform, Docker, Argo CD, AWS, Cloudflare, Linux, Grafana and Zabbix, always aiming for scalable, reliable and easy-to-maintain solutions.",
+    "p4": "I am currently studying Systems Analysis and Development (ADS) and continuously expanding my knowledge in Cloud, Kubernetes and Software Engineering. I also study English and German with the goal of working on international teams and projects.",
     "cv": "Download CV"
   },
   "services": {

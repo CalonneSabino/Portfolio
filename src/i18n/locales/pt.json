@@ -13,7 +13,7 @@
     "greeting": "Olá, me chamo",
     "name": "Calonne Sabino",
     "role": "E eu sou",
-    "roleSpan": "DevOps Engineer"
+    "typedStrings": ["DevOps Engineer", "Dev Frontend", "Gamer 🎮", "Mãe de pet 🐁🐈"]
   },
 
   "about": {
@@ -21,15 +21,15 @@
     "subtitle": "Quem sou",
 
     "intro": "Me chamo Calonne e sou",
-    "introSpan": "DevOps Engineer & Dev Frontend",
+    "introSpan": "DevOps Engineer",
 
-    "p1": "Sou Desenvolvedora Full Stack com experiência profissional em React e TypeScript. Atualmente atuo como DevOps Assistant, trabalhando com infraestrutura em nuvem, automação de deploys e provisionamento de infraestrutura utilizando AWS e Terraform.",
+    "p1": "Atuo como DevOps Engineer, projetando e construindo infraestruturas do zero com base na arquitetura de cada projeto, além de manter e evoluir ambientes existentes utilizando AWS e Terraform.",
 
-    "p2": "Minha experiência em desenvolvimento e DevOps me permite compreender todo o ciclo de vida de uma aplicação, desde o desenvolvimento de novas funcionalidades até o provisionamento de infraestrutura, deploy, monitoramento e manutenção de ambientes em produção.",
+    "p2": "Também tenho experiência profissional em desenvolvimento frontend com React e TypeScript, o que me permite entender todo o ciclo de vida de uma aplicação — desde a interface até a infraestrutura, deploy e monitoramento em produção.",
 
-    "p3": "No dia a dia trabalho com GitLab CI/CD, Terraform, Docker, Argo CD, AWS, Cloudflare, Linux, Grafana e Zabbix. Também participo da implementação de projetos de infraestrutura e automação, sempre buscando soluções escaláveis, confiáveis e de fácil manutenção.",
+    "p3": "No dia a dia trabalho com GitLab CI/CD, Terraform, Docker, Argo CD, AWS, Cloudflare, Linux, Grafana e Zabbix, sempre buscando soluções escaláveis, confiáveis e de fácil manutenção.",
 
-    "p4": "Atualmente curso Análise e Desenvolvimento de Sistemas (ADS) e continuo aprofundando meus conhecimentos em Cloud, DevOps e Engenharia de Software. Também estudo inglês e alemão com o objetivo de atuar em equipes e projetos internacionais.",
+    "p4": "Atualmente curso Análise e Desenvolvimento de Sistemas (ADS) e continuo aprofundando meus conhecimentos em Cloud, Kubernetes e Engenharia de Software. Também estudo inglês e alemão com o objetivo de atuar em equipes e projetos internacionais.",
 
     "cv": "Download CV"
   },
