@@ -6,6 +6,8 @@
     "skills": "Tecnologias",
     "certificates": "Formação",
     "devops": "DevOps",
+    "contributions": "Projetos",
+    "projects": "Contribuições",
     "contact": "Contato"
   },
 
@@ -23,7 +25,7 @@
     "intro": "Me chamo Calonne e sou",
     "introSpan": "DevOps Engineer",
 
-    "p1": "Atuo como DevOps Engineer, projetando e construindo infraestruturas do zero com base na arquitetura de cada projeto, além de manter e evoluir ambientes existentes utilizando AWS e Terraform.",
+    "p1": "Atuo como DevOps, projetando e construindo infraestruturas do zero com base na arquitetura de cada projeto, além de manter e evoluir ambientes existentes utilizando AWS e Terraform.",
 
     "p2": "Também tenho experiência profissional em desenvolvimento frontend com React e TypeScript, o que me permite entender todo o ciclo de vida de uma aplicação — desde a interface até a infraestrutura, deploy e monitoramento em produção.",
 
@@ -64,7 +66,7 @@
 
     "p2": "Também tenho experiência profissional em desenvolvimento com React e TypeScript, o que me permite entender todo o ciclo de vida de uma aplicação.",
 
-    "p3": "Acredito em aprendizado contínuo — estou sempre aprofundando meus conhecimentos em Cloud, Kubernetes e Engenharia de Software.",
+    "p3": "Acredito em aprendizado contínuo, estou sempre aprofundando meus conhecimentos em Cloud, Kubernetes e Engenharia de Software.",
 
     "more": "Ver currículo",
     "labelDevOps": "DevOps & Cloud",
@@ -87,7 +89,7 @@
 
       "steps": {
         "gitlab": {
-          "name": "GitLab",
+          "name": "GitLab e Github",
           "desc": "Controle de versão e colaboração"
         },
         "cicd": {
@@ -126,6 +128,67 @@
     },
 
     "tools": "Tecnologias utilizadas"
+  },
+
+  "contributions": {
+    "title": "Projetos",
+    "statsLabel": "Escala de atuação",
+    "areasLabel": "Áreas de contribuição",
+    "intlNote": "Participação técnica em projetos de infraestrutura para plataformas digitais distribuídas em múltiplos países e mercados internacionais, incluindo operações na Europa, América do Norte e América do Sul.",
+    "stats": {
+      "stacks":   "Stacks Terraform",
+      "accounts": "Contas AWS",
+      "projects": "Projetos GitLab monitorados",
+      "catalogs": "Catálogos CI/CD mantidos",
+      "envs":     "Ambientes (dev, QA, preprod, prod)",
+      "commits":  "Commits no repo central de Terraform"
+    },
+    "areas": [
+      { "key": "infra",     "label": "Infraestrutura Cloud" },
+      { "key": "cicd",      "label": "CI/CD & Platform Engineering" },
+      { "key": "security",  "label": "Segurança Cloud & IAM" },
+      { "key": "incident",  "label": "Resposta a Incidentes" },
+      { "key": "observ",    "label": "Observabilidade & Monitoramento" },
+      { "key": "finops",    "label": "FinOps & Governança de Custos" },
+      { "key": "streaming", "label": "Streaming & Infraestrutura de Vídeo" }
+    ]
+  },
+
+  "projects": {
+    "title": "Contribuições",
+    "inProgress": "Em andamento",
+    "items": {
+      "pipeline-map": {
+        "category": "Automação",
+        "title": "Mapa de consumidores CI/CD",
+        "desc": "Job agendado que varre mais de 570 projetos do GitLab via API REST e GraphQL para mapear quais templates de pipeline estão em uso, rastreando versão por consumidor em páginas Wiki atualizadas automaticamente."
+      },
+      "runners-dashboard": {
+        "category": "Observabilidade",
+        "title": "Dashboard de runners GitLab",
+        "desc": "Painel interno em tempo real com semáforo de saúde, fila de jobs com mais de 2 minutos, uso por projeto e visibilidade das máquinas spot na AWS. Inclui ferramenta MCP para diagnóstico assistido por IA."
+      },
+      "finops-tagging": {
+        "category": "Infraestrutura",
+        "title": "FinOps — Tags de custo no Terraform",
+        "desc": "Padronização de tags de custo em mais de 100 stacks Terraform distribuídos em 9 contas e 4 ambientes AWS, criando a base para rateio por produto e tenant."
+      },
+      "security-audit": {
+        "category": "Segurança",
+        "title": "Auditoria de segurança e resposta a CVE",
+        "desc": "Inventário de Security Groups em múltiplas contas, regras WAF para CVEs críticas, validação de segurança em pipelines, migração de access keys para IAM Roles. Access keys com regra de ip."
+      },
+      "bastion-ssh": {
+        "category": "Automação",
+        "title": "Automação de acesso SSH via bastion",
+        "desc": "Script que provisiona acesso SSH por desenvolvedor: gera par de chaves RSA 4096 por e-mail, senha forte gerada na hora e arquivo de acesso padronizado para bastion na AWS."
+      },
+      "pipeline-orchestrator": {
+        "category": "Infraestrutura",
+        "title": "Pipeline Orchestrator — Multicloud",
+        "desc": "Redesenho arquitetural para unificar 8 catálogos de pipeline ECS em um único catálogo baseado em recurso, com preparação para múltiplas nuvens (AWS, Azure e GCP). Stacks de teste e roadmap documentados."
+      }
+    }
   },
 
   "contact": {

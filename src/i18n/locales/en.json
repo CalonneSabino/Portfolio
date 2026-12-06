@@ -6,6 +6,8 @@
     "skills": "Skills",
     "certificates": "Certificates",
     "devops": "DevOps",
+    "contributions": "Projects",
+    "projects": "Contributions",
     "contact": "Contact"
   },
   "home": {
@@ -75,6 +77,67 @@
     },
     "tools": "Tools & Technologies"
   },
+  "contributions": {
+    "title": "Projects",
+    "statsLabel": "Scale of work",
+    "areasLabel": "Areas of expertise",
+    "intlNote": "Technical participation in infrastructure projects for digital platforms distributed across multiple countries and international markets, including operations in Europe, North America and South America.",
+    "stats": {
+      "stacks":   "Terraform stacks",
+      "accounts": "AWS accounts",
+      "projects": "GitLab projects monitored",
+      "catalogs": "CI/CD catalogs maintained",
+      "envs":     "Environments (dev, QA, preprod, prod)",
+      "commits":  "Commits in central Terraform repo"
+    },
+    "areas": [
+      { "key": "infra",     "label": "Cloud Infrastructure" },
+      { "key": "cicd",      "label": "CI/CD & Platform Engineering" },
+      { "key": "security",  "label": "Cloud Security & IAM" },
+      { "key": "incident",  "label": "Incident Response" },
+      { "key": "observ",    "label": "Observability & Monitoring" },
+      { "key": "finops",    "label": "FinOps & Cost Governance" },
+      { "key": "streaming", "label": "Streaming & Video Infrastructure" }
+    ]
+  },
+
+  "projects": {
+    "title": "Contributions",
+    "inProgress": "In Progress",
+    "items": {
+      "pipeline-map": {
+        "category": "Automation",
+        "title": "CI/CD Pipeline Consumer Map",
+        "desc": "Scheduled job that scans 570+ GitLab projects via REST and GraphQL APIs to map which pipeline catalog templates are in use, tracking versions per consumer on automatically updated Wiki pages."
+      },
+      "runners-dashboard": {
+        "category": "Observability",
+        "title": "GitLab Runners Dashboard",
+        "desc": "Real-time internal monitoring panel with health indicators, job queue analysis (>2 min), per-project usage breakdown, and AWS spot worker visibility. Includes an MCP tool for AI-assisted diagnostics."
+      },
+      "finops-tagging": {
+        "category": "Infrastructure",
+        "title": "FinOps — Cost Tagging on Terraform",
+        "desc": "Standardized cost allocation tags (Owner, Repository, Stage, CostValue, DeployedAt) across 100+ Terraform stacks in 9 AWS accounts and 4 environments, establishing the baseline for per-product and per-tenant billing."
+      },
+      "security-audit": {
+        "category": "Security",
+        "title": "Security Audit & CVE Response",
+        "desc": "Security Group inventory across multiple AWS accounts, WAF rules for critical CVEs, secrets removed from CI/CD pipeline logs, IAM access key migration to roles, and CIS posture assessment with Prowler."
+      },
+      "bastion-ssh": {
+        "category": "Automation",
+        "title": "SSH Bastion Access Automation",
+        "desc": "Script that automates SSH access provisioning per developer: generates RSA 4096 key pairs per email, strong generated password, and standardized access file. Integrated with a Terraform bastion stack on AWS."
+      },
+      "pipeline-orchestrator": {
+        "category": "Infrastructure",
+        "title": "Pipeline Orchestrator — Multicloud",
+        "desc": "Architectural redesign to unify 8 ECS pipeline catalogs into a single resource-based catalog with multi-cloud preparation for AWS, Azure and GCP. Test stacks and decision roadmap fully documented."
+      }
+    }
+  },
+
   "contact": {
     "title": "Contact",
     "subtitle": "Get in touch",

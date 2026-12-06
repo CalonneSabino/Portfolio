@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react'
 import { useTranslation } from 'react-i18next'
 
-const navKeys = ['home', 'about', 'services', 'skills', 'certificates', 'devops', 'contact'] as const
+const navKeys = ['home', 'about', 'services', 'skills', 'devops', 'contributions', 'projects', 'contact'] as const
 
 export default function Navbar() {
   const { t, i18n } = useTranslation()

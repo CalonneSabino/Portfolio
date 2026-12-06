@@ -17,7 +17,7 @@ const tools: Tool[] = [
   { name: 'Grafana',      icon: 'fas fa-chart-area',    color: '#F46800', category: 'Observability' },
   { name: 'Prometheus',   icon: 'fas fa-fire',          color: '#E6522C', category: 'Metrics & Alerting' },
   { name: 'Zabbix',       icon: 'fas fa-bell',          color: '#CC0000', category: 'Monitoring' },
-  { name: 'Falcon',       icon: 'fas fa-shield-halved', color: '#E00C1F', category: 'Endpoint Security' },
+  { name: 'Falcon',       icon: 'fas fa-shield-halved', color: '#E00C1F', category: 'Security' },
 ]
 
 const containerVariants = {
