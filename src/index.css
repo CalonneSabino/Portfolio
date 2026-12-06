@@ -112,7 +112,7 @@
 /* home */
 .home {
   display: flex;
-  background: url('/img/banner-bg.png') no-repeat top;
+  background: url('/Portfolio/img/banner-bg.png') no-repeat top;
   height: 100vh;
   color: #fff;
   min-height: 500px;

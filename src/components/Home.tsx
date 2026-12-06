@@ -45,7 +45,7 @@ export default function Home() {
       <div className="max-width">
         <div className="home-content">
           <div className="logo">
-            <img src="/img/header-img.svg" alt="Astronauta" className="animated-logo" />
+            <img src={`${import.meta.env.BASE_URL}img/header-img.svg`} alt="Astronauta" className="animated-logo" />
           </div>
           <div className="text1">{t('home.greeting')}</div>
           <div className="text2">{t('home.name')}</div>

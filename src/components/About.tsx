@@ -9,7 +9,7 @@ export default function About() {
         <h2 className="title">{t('about.title')}</h2>
         <div className="about-content">
           <div className="colum left">
-            <img src="/img/profile-1.jpeg" alt="Foto de perfil" />
+            <img src={`${import.meta.env.BASE_URL}img/profile-1.jpeg`} alt="Foto de perfil" />
           </div>
           <div className="column right">
             <div className="text">
