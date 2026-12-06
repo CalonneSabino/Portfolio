@@ -187,6 +187,7 @@ section .title {
   margin: 60px;
   padding-bottom: 20px;
   font-family: 'Ubuntu', sans-serif;
+  z-index: 2;
 }
 
 section .title::before {
@@ -978,10 +979,18 @@ section .title::after {
 }
 
 @media (max-width: 900px) {
-  .workflow-row,
-  .workflow-row.reverse {
+  section .title { margin: 30px 20px 40px; font-size: 32px; }
+
+  .workflow-row {
     flex-wrap: wrap;
     flex-direction: column;
+    align-items: center;
+    gap: 4px;
+  }
+
+  .workflow-row.reverse {
+    flex-wrap: wrap;
+    flex-direction: column-reverse;
     align-items: center;
     gap: 4px;
   }
@@ -994,11 +1003,13 @@ section .title::after {
     padding: 2px 0;
   }
 
-  .workflow-cell {
-    flex-direction: column;
-  }
-
+  .workflow-cell { flex-direction: column; }
+  .workflow-inner { width: 100%; }
   .workflow-step { width: 200px; }
+
+  .contributions-stats { grid-template-columns: repeat(2, 1fr); }
+  .projects-grid { grid-template-columns: 1fr; }
+  .contributions-label { margin-top: 8px; }
 }
 
 @media (max-width: 480px) {
